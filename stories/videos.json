@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-20T18:00:00+08:00",
+  "videos": [
+    {
+      "id": "v001",
+      "number": 1,
+      "title": "答對英文題，鏽劍就亮了？",
+      "ganjingId": "1j2ua7ibvgg6cAujbNXEMjvIM1ec1c",
+      "cover": "stories/videos/covers/v001.jpg",
+      "publishedAt": "2026-12-19T09:33:00+08:00",
+      "durationSeconds": 192
+    }
+  ]
+}
