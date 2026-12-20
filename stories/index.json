@@ -1,0 +1,197 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-20T06:36:44+08:00",
+  "series": {
+    "id": "blackcrystal-prologue",
+    "title": "英格麗旭遠征：黑晶紀元・序章"
+  },
+  "episodes": [
+    {
+      "id": "ep001",
+      "number": 1,
+      "title": "森林裡的第一道光",
+      "chapter": "序章",
+      "publishedAt": "2026-12-11T22:04:00+08:00",
+      "path": "stories/ep001.json",
+      "cover": "stories/covers/ep001.jpg",
+      "wordCount": 1666,
+      "revision": 1
+    },
+    {
+      "id": "ep002",
+      "number": 2,
+      "title": "不會迷路的羅盤",
+      "chapter": "序章",
+      "publishedAt": "2026-12-12T12:30:00+08:00",
+      "path": "stories/ep002.json",
+      "cover": "stories/covers/ep002.jpg",
+      "wordCount": 1790,
+      "revision": 1
+    },
+    {
+      "id": "ep003",
+      "number": 3,
+      "title": "一顆會打呼的蛋",
+      "chapter": "序章",
+      "publishedAt": "2026-12-12T20:00:00+08:00",
+      "path": "stories/ep003.json",
+      "cover": "stories/covers/ep003.jpg",
+      "wordCount": 2258,
+      "revision": 1
+    },
+    {
+      "id": "ep004",
+      "number": 4,
+      "title": "不會說話的夥伴",
+      "chapter": "序章",
+      "publishedAt": "2026-12-13T12:30:00+08:00",
+      "path": "stories/ep004.json",
+      "cover": "stories/covers/ep004.jpg",
+      "wordCount": 1998,
+      "revision": 1
+    },
+    {
+      "id": "ep005",
+      "number": 5,
+      "title": "被遺忘的機械生命",
+      "chapter": "序章",
+      "publishedAt": "2026-12-13T20:00:00+08:00",
+      "path": "stories/ep005.json",
+      "cover": "stories/covers/ep005.jpg",
+      "wordCount": 2269,
+      "revision": 1
+    },
+    {
+      "id": "ep006",
+      "number": 6,
+      "title": "迷霧狼王的警告",
+      "chapter": "序章",
+      "publishedAt": "2026-12-14T12:30:00+08:00",
+      "path": "stories/ep006.json",
+      "cover": "stories/covers/ep006.jpg",
+      "wordCount": 2281,
+      "revision": 1
+    },
+    {
+      "id": "ep007",
+      "number": 7,
+      "title": "迷霧深處的王者",
+      "chapter": "序章",
+      "publishedAt": "2026-12-14T20:00:00+08:00",
+      "path": "stories/ep007.json",
+      "cover": "stories/covers/ep007.jpg",
+      "wordCount": 1915,
+      "revision": 1
+    },
+    {
+      "id": "ep008",
+      "number": 8,
+      "title": "勇氣不是不害怕",
+      "chapter": "序章",
+      "publishedAt": "2026-12-15T12:30:00+08:00",
+      "path": "stories/ep008.json",
+      "cover": "stories/covers/ep008.jpg",
+      "wordCount": 1466,
+      "revision": 1
+    },
+    {
+      "id": "ep009",
+      "number": 9,
+      "title": "智慧之劍的覺醒",
+      "chapter": "序章",
+      "publishedAt": "2026-12-15T20:00:00+08:00",
+      "path": "stories/ep009.json",
+      "cover": "stories/covers/ep009.jpg",
+      "wordCount": 1781,
+      "revision": 1
+    },
+    {
+      "id": "ep010",
+      "number": 10,
+      "title": "葛登留下的線索",
+      "chapter": "序章",
+      "publishedAt": "2026-12-16T12:30:00+08:00",
+      "path": "stories/ep010.json",
+      "cover": "stories/covers/ep010.jpg",
+      "wordCount": 1805,
+      "revision": 1
+    },
+    {
+      "id": "ep011",
+      "number": 11,
+      "title": "三千金幣的點心",
+      "chapter": "序章",
+      "publishedAt": "2026-12-16T20:00:00+08:00",
+      "path": "stories/ep011.json",
+      "cover": "stories/covers/ep011.jpg",
+      "wordCount": 1121,
+      "revision": 1
+    },
+    {
+      "id": "ep012",
+      "number": 12,
+      "title": "會走路的古董",
+      "chapter": "序章",
+      "publishedAt": "2026-12-17T12:30:00+08:00",
+      "path": "stories/ep012.json",
+      "cover": "stories/covers/ep012.jpg",
+      "wordCount": 1588,
+      "revision": 1
+    },
+    {
+      "id": "ep013",
+      "number": 13,
+      "title": "市集裡的小英雄",
+      "chapter": "序章",
+      "publishedAt": "2026-12-17T20:00:00+08:00",
+      "path": "stories/ep013.json",
+      "cover": "stories/covers/ep013.jpg",
+      "wordCount": 1567,
+      "revision": 1
+    },
+    {
+      "id": "ep014",
+      "number": 14,
+      "title": "鐘樓的祕密",
+      "chapter": "序章",
+      "publishedAt": "2026-12-18T12:30:00+08:00",
+      "path": "stories/ep014.json",
+      "cover": "stories/covers/ep014.jpg",
+      "wordCount": 1580,
+      "revision": 1
+    },
+    {
+      "id": "ep015",
+      "number": 15,
+      "title": "來自地下的警報",
+      "chapter": "序章",
+      "publishedAt": "2026-12-18T20:00:00+08:00",
+      "path": "stories/ep015.json",
+      "cover": "stories/covers/ep015.jpg",
+      "wordCount": 1900,
+      "revision": 1
+    },
+    {
+      "id": "ep016",
+      "number": 16,
+      "title": "不能出聲的市集",
+      "chapter": "序章",
+      "publishedAt": "2026-12-19T12:30:00+08:00",
+      "path": "stories/ep016.json",
+      "cover": "stories/covers/ep016.jpg",
+      "wordCount": 1934,
+      "revision": 1
+    },
+    {
+      "id": "ep017",
+      "number": 17,
+      "title": "甲殼下的秘密",
+      "chapter": "序章",
+      "publishedAt": "2026-12-19T20:00:00+08:00",
+      "path": "stories/ep017.json",
+      "cover": "stories/covers/ep017.jpg",
+      "wordCount": 2118,
+      "revision": 1
+    }
+  ]
+}
