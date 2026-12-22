@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T06:36:44+08:00",
+  "updatedAt": "2026-12-22T21:50:00+08:00",
   "series": {
     "id": "blackcrystal-prologue",
     "title": "英格麗旭遠征：黑晶紀元・序章"
@@ -191,6 +191,61 @@
       "path": "stories/ep017.json",
       "cover": "stories/covers/ep017.jpg",
       "wordCount": 2118,
+      "revision": 1
+    },
+    {
+      "id": "ep018",
+      "number": 18,
+      "title": "毒蛇殺手",
+      "chapter": "序章",
+      "publishedAt": "2026-12-20T12:30:00+08:00",
+      "path": "stories/ep018.json",
+      "cover": "stories/covers/ep018.jpg",
+      "wordCount": 2670,
+      "revision": 1
+    },
+    {
+      "id": "ep019",
+      "number": 19,
+      "title": "猴子也會上當",
+      "chapter": "序章",
+      "publishedAt": "2026-12-20T20:00:00+08:00",
+      "path": "stories/ep019.json",
+      "cover": "stories/covers/ep019.jpg",
+      "wordCount": 1938,
+      "revision": 1
+    },
+    {
+      "id": "ep020",
+      "number": 20,
+      "title": "回聲裡的名字",
+      "chapter": "序章",
+      "publishedAt": "2026-12-21T14:28:00+08:00",
+      "path": "stories/ep020.json",
+      "cover": "stories/covers/ep020.jpg",
+      "wordCount": 1785,
+      "revision": 1
+    },
+    {
+      "id": "ep021",
+      "number": 21,
+      "title": "失控的馬車",
+      "chapter": "序章",
+      "publishedAt": "2026-12-21T20:00:00+08:00",
+      "path": "stories/ep021.json",
+      "cover": "stories/covers/ep021.jpg",
+      "wordCount": 2071,
+      "revision": 1
+    },
+    {
+      "id": "ep022",
+      "number": 22,
+      "title": "猜不到的答案",
+      "chapter": "序章",
+      "publishedAt": "2026-12-22T12:30:00+08:00",
+      "path": "stories/ep022.json",
+      "cover": "stories/covers/ep022.jpg",
+      "wordCount": 2094,
       "revision": 1
     }
   ]
