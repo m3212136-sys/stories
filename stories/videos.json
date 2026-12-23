@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T18:00:00+08:00",
+  "updatedAt": "2026-12-23T19:10:00+08:00",
   "videos": [
     {
       "id": "v001",
@@ -10,6 +10,15 @@
       "cover": "stories/videos/covers/v001.jpg",
       "publishedAt": "2026-12-19T09:33:00+08:00",
       "durationSeconds": 192
+    },
+    {
+      "id": "v002",
+      "number": 2,
+      "title": "麵包換來的羅盤，真的不會迷路？",
+      "ganjingId": "1j37089dk8n3vGTfihexD8XiW1oq1c",
+      "cover": "stories/videos/covers/v002.jpg",
+      "publishedAt": "2026-12-23T19:00:00+08:00",
+      "durationSeconds": 229
     }
   ]
 }
