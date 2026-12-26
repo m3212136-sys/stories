@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T19:10:00+08:00",
+  "updatedAt": "2026-12-26T19:15:00+08:00",
   "videos": [
     {
       "id": "v001",
@@ -19,6 +19,15 @@
       "cover": "stories/videos/covers/v002.jpg",
       "publishedAt": "2026-12-23T19:00:00+08:00",
       "durationSeconds": 229
+    },
+    {
+      "id": "v003",
+      "number": 3,
+      "title": "蛋在打呼，還滾下山坡了？",
+      "ganjingId": "1j3dmvo7g4k751PJ1SWV1imRb11l1c",
+      "cover": "stories/videos/covers/v003.jpg",
+      "publishedAt": "2026-12-26T19:00:00+08:00",
+      "durationSeconds": 291
     }
   ]
 }
