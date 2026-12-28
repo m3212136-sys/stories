@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T13:07:25+08:00",
+  "updatedAt": "2026-12-28T12:30:00+08:00",
   "series": {
     "id": "blackcrystal-prologue",
     "title": "英格麗旭遠征：黑晶紀元・序章"
@@ -257,6 +257,17 @@
       "path": "stories/ep023.json",
       "cover": "stories/covers/ep023.jpg",
       "wordCount": 1992,
+      "revision": 1
+    },
+    {
+      "id": "ep024",
+      "number": 24,
+      "title": "最堅固的夥伴",
+      "chapter": "序章",
+      "publishedAt": "2026-12-28T12:30:00+08:00",
+      "path": "stories/ep024.json",
+      "cover": "stories/covers/ep024.jpg",
+      "wordCount": 1972,
       "revision": 1
     }
   ]
