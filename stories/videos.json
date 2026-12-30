@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T19:15:00+08:00",
+  "updatedAt": "2026-12-30T19:05:00+08:00",
   "videos": [
     {
       "id": "v001",
@@ -28,6 +28,15 @@
       "cover": "stories/videos/covers/v003.jpg",
       "publishedAt": "2026-12-26T19:00:00+08:00",
       "durationSeconds": 291
+    },
+    {
+      "id": "v004",
+      "number": 4,
+      "title": "小恐龍把狼尾巴當磨牙玩具？",
+      "ganjingId": "1j3erk9gkml18I6J7wIL5YcRC1601c",
+      "cover": "stories/videos/covers/v004.jpg",
+      "publishedAt": "2026-12-30T19:00:00+08:00",
+      "durationSeconds": 293
     }
   ]
 }
